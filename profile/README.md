@@ -83,6 +83,25 @@ primacy of reality, into JSON and CSV ready for legal research.
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🔥 [pfsense-wazuh-segmentation-lab](https://github.com/PortafolioSor0/pfsense-wazuh-segmentation-lab)
+**Network security** · university lab, solo
+
+Rebuilds a pfSense firewall policy from zero rules with default-deny and least
+privilege, verifies every block with positive and negative tests, and deploys Wazuh 4.12
+agents on two DMZ servers (one compiled from source on Alpine/musl). Seven incidents
+documented, including what could not be verified.
+
+![pfSense](https://img.shields.io/badge/-pfSense-212121?logo=pfsense&logoColor=white)
+![Wazuh](https://img.shields.io/badge/-Wazuh-005571)
+![Alpine](https://img.shields.io/badge/-Alpine%20Linux-0D597F?logo=alpinelinux&logoColor=white)
+![Debian](https://img.shields.io/badge/-Debian-A81D33?logo=debian&logoColor=white)
+
+</td>
+<td width="50%" valign="top"></td>
+</tr>
 </table>
 
 ## Skills
@@ -108,7 +127,7 @@ primacy of reality, into JSON and CSV ready for legal research.
 <td><b>Tools</b></td>
 <td>
 
-![Selenium](https://img.shields.io/badge/-Selenium-43B02A?logo=selenium&logoColor=white) ![mitmproxy](https://img.shields.io/badge/-mitmproxy-6c4f8c) ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white) ![Flask](https://img.shields.io/badge/-Flask-000000?logo=flask&logoColor=white)
+![Selenium](https://img.shields.io/badge/-Selenium-43B02A?logo=selenium&logoColor=white) ![mitmproxy](https://img.shields.io/badge/-mitmproxy-6c4f8c) ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white) ![Flask](https://img.shields.io/badge/-Flask-000000?logo=flask&logoColor=white) ![pfSense](https://img.shields.io/badge/-pfSense-212121?logo=pfsense&logoColor=white) ![Wazuh](https://img.shields.io/badge/-Wazuh-005571)
 
 </td>
 </tr>
@@ -116,7 +135,7 @@ primacy of reality, into JSON and CSV ready for legal research.
 <td><b>Practices</b></td>
 <td>
 
-security hardening · threat modeling · change management · AI agent security · experiment reproducibility · technical documentation
+security hardening · threat modeling · change management · AI agent security · experiment reproducibility · technical documentation · least-privilege firewall design · SIEM agent deployment
 
 </td>
 </tr>
